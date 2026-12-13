@@ -46,10 +46,6 @@
   <img src="https://streak-stats.demolab.com?user=Gupfister&theme=tokyonight&hide_border=true&locale=pt_BR" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Gupfister&theme=tokyo-night&hide_border=true&area=true" width="95%" />
-</p>
-
 ---
 
 ### 🚀 Projetos em destaque
