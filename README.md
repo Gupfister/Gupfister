@@ -1,6 +1,6 @@
 <!-- Cabeçalho -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:7F00FF,100:00F5FF&height=220&section=header&text=GUPFISTER&fontSize=70&fontColor=00F5FF&fontAlign=50&fontAlignY=42&desc=%7B%20Desenvolvedor%20Full%20Stack%20%7D&descSize=18&descAlignY=65&descAlign=50&animation=twinkling&stroke=00F5FF&strokeWidth=1" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:1A0B2E,100:0D1117&height=220&section=header&text=GUPFISTER&fontSize=70&fontColor=00F5FF&fontAlign=50&fontAlignY=42&desc=%7B%20Desenvolvedor%20Full%20Stack%20%7D&descSize=18&descAlignY=65&descAlign=50&animation=twinkling&stroke=00F5FF&strokeWidth=1" />
 </p>
 
 <!-- Terminal digitando -->
